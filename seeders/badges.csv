@@ -1,0 +1,12 @@
+name,description,icon,requirement_code,level,required_count
+Primer Paso,Propon tu primera decisión,🌱,first_decision,1,1
+Visionario,Propón 5 decisiones,🔮,first_decision,2,5
+Orador,Escribe tu primer argumento,🗣️,first_argument,1,1
+Debatiente,Escribe 10 argumentos,🔥,first_argument,2,10
+Conciliador,Vota en tu primera decisión,🤝,first_vote,1,1
+Demócrata,Vota en 10 decisiones,🗳️,first_vote,2,10
+Popular,Recibe 5 reacciones en un argumento,❤️,received_reactions,1,5
+Influencer,Recibe 20 reacciones en tus argumentos,🌟,received_reactions,2,20
+Madrugador,Vota en la primera hora de una decisión,⏰,early_voter,1,1
+Fiel,Participa en todas las decisiones de la semana,📅,weekly_participation,1,7
+Admin Responsable,Aprueba tu primer usuario,🛡️,admin_approval,1,1

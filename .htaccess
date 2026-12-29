@@ -1,0 +1,3 @@
+<FilesMatch "^(\.|docker-compose\.yml|Dockerfile|deploy\.sh|init\.sql|README\.md|LICENSE)">
+    Require all denied
+</FilesMatch>

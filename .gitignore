@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+nginx_*.conf
+*.log
+.DS_Store

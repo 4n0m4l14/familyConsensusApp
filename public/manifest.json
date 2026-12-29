@@ -1,0 +1,22 @@
+{
+  "name": "App Familia - Decisiones",
+  "short_name": "AppFamilia",
+  "description": "Aplicación privada para toma de decisiones familiares por consenso.",
+  "start_url": "/public/dashboard.php",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#f97316",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3532/3532585.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3532/3532585.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
